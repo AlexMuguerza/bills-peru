@@ -32,7 +32,7 @@ export function Testimonials() {
     <section
       id="historias"
       ref={ref}
-      className="relative overflow-hidden bg-stone-950 py-32 text-stone-100"
+      className="relative overflow-hidden bg-stone-50 py-32 text-stone-900"
     >
       <div className="absolute inset-0 grid-lines opacity-50" />
       <div className="mx-auto max-w-[1400px] px-6 md:px-10">
@@ -43,8 +43,8 @@ export function Testimonials() {
 
         <h2 className="mt-8 max-w-4xl font-display text-5xl leading-[1.05] tracking-tight md:text-7xl">
           Lo que dicen quienes{' '}
-          <span className="italic text-[#c8a35a]">ya caminan</span>{' '}
-          <span className="italic text-[#c8a35a]">con nosotros</span>.
+          <span className="italic text-[#e63946]">repiten par</span>{' '}
+          <span className="italic text-[#e63946]">tras par</span>.
         </h2>
 
         <div className="mt-20 grid grid-cols-1 gap-6 md:grid-cols-3">
@@ -52,24 +52,24 @@ export function Testimonials() {
             <article
               key={t.name}
               className={[
-                't-card group relative overflow-hidden rounded-3xl border border-white/5 bg-stone-900/40 p-8 backdrop-blur transition-transform duration-500 will-change-transform hover:-translate-y-2',
+                't-card group relative overflow-hidden rounded-3xl border border-stone-200 bg-white p-8 backdrop-blur shadow-sm transition-transform duration-500 will-change-transform hover:-translate-y-2 hover:shadow-xl hover:shadow-red-500/10',
                 i === 1 ? 'md:translate-y-8' : '',
               ].join(' ')}
             >
-              <span className="absolute -right-6 -top-10 font-display text-[12rem] leading-none text-stone-800/40 transition-colors duration-500 group-hover:text-[#c8a35a]/20">
+              <span className="absolute -right-6 -top-10 font-display text-[12rem] leading-none text-stone-200 transition-colors duration-500 group-hover:text-[#e63946]/20">
                 ”
               </span>
-              <blockquote className="relative font-display text-2xl leading-snug text-stone-100 md:text-[26px]">
+              <blockquote className="relative font-display text-2xl leading-snug text-stone-900 md:text-[26px]">
                 {t.quote}
               </blockquote>
-              <footer className="mt-10 flex items-center justify-between border-t border-stone-800 pt-6 text-sm">
+              <footer className="mt-10 flex items-center justify-between border-t border-stone-200 pt-6 text-sm">
                 <div>
-                  <p className="text-stone-100">{t.name}</p>
+                  <p className="text-stone-900">{t.name}</p>
                   <p className="mt-1 text-xs uppercase tracking-[0.18em] text-stone-500">
                     {t.role}
                   </p>
                 </div>
-                <span className="text-xs text-[#e6c47a]">★★★★★</span>
+                <span className="text-xs text-[#e63946]">★★★★★</span>
               </footer>
             </article>
           ))}

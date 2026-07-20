@@ -1,7 +1,7 @@
-import nadalImg from '../assets/collections/nadal-toffi-premium.png'
-import monsterImg from '../assets/collections/monster-habano-suela02-amarillo.png'
-import cheapImg from '../assets/collections/cheap-habano-suela02.png'
-import armadilloImg from '../assets/collections/armadillo-habano-suela01.png'
+import urbana1Img from '../assets/collections/nadal-toffi-premium.png'
+import urbana2Img from '../assets/collections/monster-habano-suela02-amarillo.png'
+import chuteraImg from '../assets/collections/cheap-habano-suela02.png'
+import ibericaImg from '../assets/collections/armadillo-habano-suela01.png'
 
 export type Product = {
   id: string
@@ -12,141 +12,159 @@ export type Product = {
   swatch: string
   image: string
   tag?: string
+  detail: string
 }
 
 export const categories = [
   {
-    slug: 'oxford',
-    title: 'Oxford',
-    subtitle: 'Cordones · Cuero pulido',
+    slug: 'urbanas',
+    title: 'Urbanas',
+    subtitle: 'Casual · Uso diario · 100% cuero',
     description:
-      'La silueta clásica que define la elegancia formal. Construida sobre horma inglesa, perfecta para el protocolo sin sacrificar comodidad.',
+      'Zapatillas urbanas hechas a mano con cuero vacuno genuino. Resistentes al uso diario, cómodas desde el primer día y con el carácter del calzado que no se pela ni se quiebra como el sintético.',
   },
   {
-    slug: 'derby',
-    title: 'Derby',
-    subtitle: 'Abierto · Calzado diario',
+    slug: 'chuteras',
+    title: 'Chuteras',
+    subtitle: 'Fútbol · Suela EVA de alta tracción',
     description:
-      'Versatilidad atemporal. Cordones abiertos que abrazan el pie, listos para el día a día de quien pisa fuerte sin prisa.',
+      'Calzado especializado para fútbol y pichangas. Capellada 100% cuero vacuno, suela de alta tracción y comodidad reforzada para quienes viven la cancha en serio.',
   },
   {
-    slug: 'loafer',
-    title: 'Loafer',
-    subtitle: 'Sin cordones · Tacón apilado',
+    slug: 'botas',
+    title: 'Botas',
+    subtitle: 'Todo terreno · Alta resistencia',
     description:
-      'Pura artesanía en cada costura. El slip-on reinventado con cuero vacuno seleccionado y suela de cuero apilado.',
+      'Botas y botines de cuero vacuno curtido para trabajo pesado, motociclismo o uso urbano contundente. Nuestra línea Ibérica es la prueba: pasaron pruebas de resistencia al fuego sin despegar una costura.',
   },
   {
-    slug: 'boot',
-    title: 'Boot',
-    subtitle: 'Caña alta · Walk Command',
+    slug: 'botines',
+    title: 'Botines',
+    subtitle: 'Estructura firme · Forro interior',
     description:
-      'Bota de vestir con espíritu andino. Estructura firme, forro interior y suela Goodyear para caminar la ciudad como se debe.',
+      'Botines de vestir con espíritu arequipeño. Horma ergonómica que se adapta al pie con el uso y plantillas intercambiables para que cada par evolución a tu pisada.',
   },
   {
-    slug: 'monk',
-    title: 'Monk Strap',
-    subtitle: 'Hebilla · Doble ajuste',
+    slug: 'mocasines',
+    title: 'Mocasines',
+    subtitle: 'Estilo · Suave · Diario',
     description:
-      'El detalle que decide. Hebilla metálica italiana sobre cuero full grain, para quien entiende que la sobriedad también destaca.',
+      'Mocasines hechos a mano con cuero seleccionado. Para la oficina, la salida casual o el viaje: la horma se amolda y la costura queda firme como el primer día.',
   },
   {
-    slug: 'mocasin',
-    title: 'Mocasín',
-    subtitle: 'Driver · Soft Construction',
+    slug: 'iberica',
+    title: 'Ibérica',
+    subtitle: 'Línea viral · Cuero vacuno',
     description:
-      'Construcción blanda tipo guante. Ideal para conducir, viajar, vivir. Cuero que se adapta al pie como una segunda piel.',
+      'Nuestra línea insignia. Bota construida en cuero vacuno de primera, armada a mano en seis días. Resistente al fuego, adaptable al pie, sin remiendos: hecha para durar.',
   },
 ] as const
 
 export const products: Product[] = [
   {
     id: 'p1',
-    name: 'Nadal Premium',
-    category: 'Oxford',
-    price: 689,
+    name: 'Nadal Toffi Premium',
+    category: 'Urbana Premium',
+    price: 169,
     currency: 'PEN',
     swatch: '#5c3a1a',
-    image: nadalImg,
-    tag: 'Best Seller',
+    image: urbana1Img,
+    tag: 'Más vendido',
+    detail:
+      'Zapatilla urbana clásica, cuero full grain curtido en Arequipa. Suela vulcanizada que no se despega.',
   },
   {
     id: 'p2',
-    name: 'Monster Yellow',
-    category: 'Derby',
-    price: 549,
+    name: 'Monster Cuero Amarilla',
+    category: 'Urbana Casual',
+    price: 159,
     currency: 'PEN',
     swatch: '#3a2412',
-    image: monsterImg,
+    image: urbana2Img,
+    detail:
+    'Bota urbana de cuero vacuno con suela de caucho. Resistente al uso diario y a la intemperie, cómoda desde el primer día.',
   },
   {
     id: 'p3',
-    name: 'Cheap',
-    category: 'Loafer',
-    price: 479,
+    name: 'Cheap Habano',
+    category: 'Chutera',
+    price: 165,
     currency: 'PEN',
     swatch: '#7a4a22',
-    image: cheapImg,
-    tag: 'Nuevo',
+    image: chuteraImg,
+    tag: 'Nueva',
+    detail:
+      'Capellada 100% cuero vacuno y suela EVA de alta tracción. Para la pichanga seria o el entreno del club.',
   },
   {
     id: 'p4',
-    name: 'Armadillo',
-    category: 'Boot',
-    price: 829,
+    name: 'Armadillo Habano',
+    category: 'Botín Vírgen',
+    price: 149,
     currency: 'PEN',
     swatch: '#1a0e07',
-    image: armadilloImg,
+    image: ibericaImg,
+    tag: 'Línea insignia',
+    detail:
+      'Bota insignia de la casa. Curtida en seis días, resistente al fuego, hecha para heredarse.',
   },
 ]
 
 export const testimonials = [
   {
-    name: 'Mateo Arispe',
-    role: 'Socio Fundador · EstudioLima',
+    name: 'Mateo Cervantes',
+    role: 'Emprendedor mayorista · Cusco',
     quote:
-      'Después de tres pares, dejé de comprar zapatos. La horma de Bills se amolda al pie; cada costura cuenta lo mismo que mis proyectos.',
+      'Empecé comprando un par para mí y hoy manejo tres tiendas en provincia con producto BILLS. La gente vuelve por la durabilidad, no por moda.',
   },
   {
-    name: 'Camila Roldán',
-    role: 'Editora de Moda',
+    name: 'Camila del Carpio',
+    role: 'Clienta desde 2022',
     quote:
-      'Lo que más destaco es el cuero: tiene memoria, brillo, envejecer bien. Es el tipo de objeto que se hereda.',
+      'Tengo el mismo par desde hace tres años. Los cuelgo en la puerta cada domingo. Nunca se rompieron, solo se hicieron míos.',
   },
   {
-    name: 'Joaquín Vidal',
-    role: 'Director Creativo',
+    name: 'Joaquín Mamani',
+    role: 'Capitán · Liga distrital Arequipa',
     quote:
-      'Los uso para todas mis reuniones. La suela cmd Leather hace ese clic discreto en cada paso: presencia sin pedir permiso.',
+      'Juego fútbol con chuteras BILLS hace dos temporadas. La suela EVA sigue viva y la capellada no se ha despegado ni una costura.',
   },
 ]
 
 export const processSteps = [
   {
     n: '01',
-    title: 'Selección de cuero',
-    desc: 'Cueros full grain de curtiembre peruana. Inspección manual de cada hoja, sin defectos ocultos.',
+    title: 'Selección del cuero',
+    desc: 'Compramos cuero vacuno en bloque directamente de curtiembre. Inspección hoja por hoja: sin defectos ocultos, solo fibra que va a durar.',
   },
   {
     n: '02',
     title: 'Patronaje y corte',
-    desc: 'Patrones cortados a mano respetando la dirección natural de la fibra para una duración superior.',
+    desc: 'Cada par tiene un patrón cortado a mano respetando la dirección de la fibra. Lo que se ve suave afuera empieza a sostenerse desde adentro.',
   },
   {
     n: '03',
-    title: 'Armado pestaña',
-    desc: 'Costura Goodyear: el cuero se une a la suela mediante una pestaña y una costura doble. Garantía 5 años.',
+    title: 'Armado a mano',
+    desc: 'Costuras dobles, suela pegada y cosida, plantilla armada. Tomamos seis días por par porque no es rápido — está bien hecho.',
   },
   {
     n: '04',
-    title: 'Acabado final',
-    desc: 'Pulido a mano con ceras naturales. Cada par se inspecciona, firma y embala individualmente.',
+    title: 'Prueba y despacho',
+    desc: 'Cada par pasa una inspección de encendido de prueba, costura y horma. Solo entonces se embolsa y sale directo de Arequipa a tu puerta.',
   },
 ]
 
 export const stats = [
   { v: '100%', l: 'Cuero vacuno' },
-  { v: '5 Años', l: 'Garantía Goodyear' },
-  { v: '72 h', l: 'Tiempo de armado' },
-  { v: '14', l: 'Pasos artesanales' },
+  { v: '6 días', l: 'Por par' },
+  { v: '100%', l: 'Hecho a mano' },
+  { v: '24/7', l: 'Envíos al Perú' },
 ]
+
+export const channel = {
+  whatsapp: '+51 946 395 115',
+  whatsappE164: '+51946395115',
+  whatsappLabel: 'Pedidos y catálogo de fábrica',
+  sede: 'Asoc. José Luis Bustamante y Rivero, Cerro Colorado, Arequipa',
+  origin: 'Orgullosamente arequipeños',
+}

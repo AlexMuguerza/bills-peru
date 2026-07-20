@@ -1,12 +1,14 @@
 import { useEffect, useRef, useState } from 'react'
 import { gsap } from 'gsap'
 
+import logoImg from '../assets/logo.png'
+
 const links = [
-  { href: '#coleccion', label: 'Colección' },
-  { href: '#categorias', label: 'Categorías' },
-  { href: '#proceso', label: 'Proceso' },
-  { href: '#historias', label: 'Historias' },
-  { href: '#contacto', label: 'Contacto' },
+  { href: '#coleccion', label: 'Catálogo' },
+  { href: '#categorias', label: 'Líneas' },
+  { href: '#proceso', label: 'Fabricación' },
+  { href: '#historias', label: 'Clientes' },
+  { href: '#contacto', label: 'Pedido' },
 ]
 
 export function Nav() {
@@ -46,16 +48,25 @@ export function Nav() {
         ref={navRef}
         className={[
           'fixed inset-x-0 top-0 z-50 transition-all duration-500',
-          scrolled ? 'py-3 backdrop-blur-xl bg-stone-950/70 border-b border-white/5' : 'py-6',
+          scrolled
+            ? 'py-3 backdrop-blur-xl bg-stone-50/80 border-b border-stone-200'
+            : 'py-6',
         ].join(' ')}
       >
         <div className="mx-auto flex max-w-[1400px] items-center justify-between px-6 md:px-10">
           <a href="#top" data-cursor="hover" className="nav-anim flex items-center gap-3">
-            <span className="grid h-8 w-8 place-items-center rounded-full border border-[#c8a35a]/60">
-              <span className="h-2 w-2 rounded-full bg-[#e6c47a]" />
-            </span>
+            {/* <span className="grid h-8 w-8 place-items-center rounded-full border border-[#e63946]/60">
+              <span className="h-2 w-2 rounded-full bg-[#ff6b6b]" />
+            </span> */}
+            <img
+              src={logoImg}
+              alt="Bills.Peru"
+              width={40}
+              height={40}
+              className='rounded-full'
+            />
             <span className="font-display text-xl leading-none tracking-tight">
-              Bills<span className="text-[#c8a35a]">.</span>Peru
+              Bills<span className="text-[#e63946]">.</span>Peru
             </span>
           </a>
 
@@ -65,21 +76,23 @@ export function Nav() {
                 key={l.href}
                 href={l.href}
                 data-cursor="hover"
-                className="nav-anim group relative text-[13px] font-medium uppercase tracking-[0.18em] text-stone-300 transition hover:text-white"
+                className="nav-anim group relative text-[13px] font-medium uppercase tracking-[0.18em] text-stone-600 transition hover:text-stone-900"
               >
                 {l.label}
-                <span className="absolute -bottom-1 left-0 h-px w-0 bg-[#c8a35a] transition-all duration-500 group-hover:w-full" />
+                <span className="absolute -bottom-1 left-0 h-px w-0 bg-[#e63946] transition-all duration-500 group-hover:w-full" />
               </a>
             ))}
           </nav>
 
           <div className="flex items-center gap-3">
             <a
-              href="#contacto"
+              href="https://wa.me/51946395115?text=Hola%20BILLS%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n"
+              target="_blank"
+              rel="noopener noreferrer"
               data-cursor="hover"
-              className="nav-anim hidden items-center gap-2 rounded-full border border-[#c8a35a]/40 bg-[#c8a35a]/5 px-5 py-2.5 text-[12px] font-medium uppercase tracking-[0.18em] text-[#e6c47a] transition hover:bg-[#c8a35a] hover:text-stone-950 md:inline-flex"
+              className="nav-anim hidden items-center gap-2 rounded-full border border-[#25D366]/50 bg-[#25D366]/8 px-5 py-2.5 text-[12px] font-medium uppercase tracking-[0.18em] text-[#1da851] transition hover:bg-[#25D366] hover:text-white md:inline-flex"
             >
-              Agenda una prueba
+              Pedir por WhatsApp
               <span aria-hidden>↗</span>
             </a>
             <button

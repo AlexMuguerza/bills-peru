@@ -43,22 +43,22 @@ export function Stats() {
   return (
     <section
       ref={ref}
-      className="relative overflow-hidden border-y border-stone-800 bg-stone-950 py-24 text-stone-100"
+      className="relative overflow-hidden border-y border-stone-200 bg-stone-50 py-24 text-stone-900"
     >
-      <div className="absolute inset-0 opacity-30" style={{
+      <div className="absolute inset-0 opacity-40" style={{
         background:
-          'radial-gradient(ellipse at center, rgba(200,163,90,0.18), transparent 60%)',
+          'radial-gradient(ellipse at center, rgba(230,57,70,0.12), transparent 60%)',
       }} />
       <div className="relative mx-auto grid max-w-[1400px] grid-cols-2 gap-10 px-6 md:grid-cols-4 md:px-10">
         {stats.map((s) => (
-          <div key={s.l} className="border-l border-stone-800 pl-6 md:border-l-0 md:pl-0 md:text-center">
+          <div key={s.l} className="border-l border-stone-200 pl-6 md:border-l-0 md:pl-0 md:text-center">
             <p
-              className="stat-num font-display text-5xl text-[#e6c47a] md:text-6xl"
+              className="stat-num font-display text-5xl text-[#e63946] md:text-6xl"
               data-value={s.v}
             >
               {s.v}
             </p>
-            <p className="mt-3 text-[11px] uppercase tracking-[0.3em] text-stone-400">
+            <p className="mt-3 text-[11px] uppercase tracking-[0.3em] text-stone-500">
               {s.l}
             </p>
           </div>

@@ -82,7 +82,7 @@ export function Cursor() {
     <>
       <div
         ref={dotRef}
-        className="pointer-events-none fixed left-0 top-0 z-[120] hidden h-2 w-2 rounded-full bg-[#e6c47a] shadow-[0_0_8px_rgba(230,196,122,0.6)] md:block"
+        className="pointer-events-none fixed left-0 top-0 z-[120] hidden h-2 w-2 rounded-full bg-[#e63946] shadow-[0_0_10px_rgba(230,57,70,0.5)] md:block"
         style={{ opacity: 0, willChange: 'transform' }}
       />
       <div
@@ -95,13 +95,13 @@ export function Cursor() {
         }}
       >
         <span
-          className="absolute inset-0 rounded-full border border-[#c8a35a]/70 [.is-hover_&]:h-20 [.is-hover_&]:w-20 [.is-hover_&]:border-[#e6c47a] [.is-hover_&]:bg-[#c8a35a]/[0.08] [.is-down_&]:scale-75"
+          className="absolute inset-0 rounded-full border border-[#e63946]/70 [.is-hover_&]:h-20 [.is-hover_&]:w-20 [.is-hover_&]:border-[#e63946] [.is-hover_&]:bg-[#e63946]/[0.08] [.is-down_&]:scale-75"
           style={{
             transition: 'inset 200ms ease, background-color 200ms ease, border-color 200ms ease, transform 200ms ease',
           }}
         />
         <span
-          className="absolute inset-0 grid place-items-center text-[10px] font-medium uppercase tracking-[0.2em] text-[#e6c47a] opacity-0 [.is-hover_&]:opacity-100"
+          className="absolute inset-0 grid place-items-center text-[10px] font-medium uppercase tracking-[0.2em] text-[#e63946] opacity-0 [.is-hover_&]:opacity-100"
           style={{ transition: 'opacity 200ms ease' }}
         >
           Ver
